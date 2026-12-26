@@ -1,0 +1,167 @@
+{
+  "backend": "D:\\Programacion\\VEXEN CONTROL\\BACKEND",
+  "files": [
+    {
+      "path": ".env.example",
+      "existed": true,
+      "originalSha256": "a55bfe491e7536ac12e5fd01f583ee4cdabf3724389dc2fc74edca83cc2cd8f4",
+      "appliedSha256": "060607005d2804c1b61f23a1e4e437b9fdac2f11ccae887a7ca9808d38446542"
+    },
+    {
+      "path": "apps/api/.env.example",
+      "existed": true,
+      "originalSha256": "b473be15cbe942b1a153137f98660531c44a06bb00399afc14a641a36862a3b4",
+      "appliedSha256": "10bec571639026631ce87ae6924a949eeacd446bfe60dc82e1b73f74e9e4b660"
+    },
+    {
+      "path": "apps/api/src/app.ts",
+      "existed": true,
+      "originalSha256": "7aa2c0cfa017164d8f7694e2c2137d35ef106c26101d679d56c6325d883e410c",
+      "appliedSha256": "e7a5129473f974aae4bc31d6e768c06d65d14f03099df1a8f4254b46452274fd"
+    },
+    {
+      "path": "apps/api/src/config/environment.ts",
+      "existed": true,
+      "originalSha256": "613a02120519c3a99696e881533af06955366f10d6b981c8b7af8a6de574189b",
+      "appliedSha256": "203830dee7898daf6631c0dfe4057ba01039a5d0dd9102a6c0a88ddab398c62e"
+    },
+    {
+      "path": "apps/api/src/index.ts",
+      "existed": true,
+      "originalSha256": "efcb109d682791b1b616e2e80c4e8eef4789cdc8042fc783febde05cf58ef0ba",
+      "appliedSha256": "c784db04383d57ee052920f7defed1f47da488da7b38d592089a37774369cbc5"
+    },
+    {
+      "path": "apps/api/src/routes/controlSettings.ts",
+      "existed": true,
+      "originalSha256": "45f7630e80891cfbab8d52f0040f1ec9bfacd773d4e17641c395ce6df4a02159",
+      "appliedSha256": "d62f632257abea8a39cd86d3a2f9bc9fafa79d07b3831a0332c21018a84b9987"
+    },
+    {
+      "path": "apps/api/src/routes/embedActions.ts",
+      "existed": true,
+      "originalSha256": "501386c8434a4cf9019459fa5bf1015d8a16e50f30e28323c8f21d78118dfef3",
+      "appliedSha256": "faf1d6d6ff5e8b3c0a176003ed10c6ab726fbf49d05c6623efcfefc2530c9dae"
+    },
+    {
+      "path": "apps/api/src/routes/social.ts",
+      "existed": true,
+      "originalSha256": "4304f6ba20393c2fa263fcddb64e98f80ec0834f1f6c19b626f1aa1d17ef1856",
+      "appliedSha256": "7183b850f629aff85600c73f3a99888acf0c05d5ce43e0360fa57cdcef38b1c3"
+    },
+    {
+      "path": "apps/api/src/routes/socialWebhooks.ts",
+      "existed": true,
+      "originalSha256": "b2c2c53d87bdb80798681219eb4561dd5052d52d3f734249008802411493732e",
+      "appliedSha256": "a00f3cd1e7068dd4e12e766d07c246c4926d055c320761224920e73c1bffab51"
+    },
+    {
+      "path": "apps/api/src/social/config.ts",
+      "existed": true,
+      "originalSha256": "da930ee098f7046911415a3644c6722aa37cff45ba5e9bdc473eeaa963bd68fa",
+      "appliedSha256": "f5bf47055ce6541f08b3cae5deb424fa2adb14c8b1c9b5f6194339a8017eb3e4"
+    },
+    {
+      "path": "apps/api/src/social/pagination.ts",
+      "existed": false,
+      "originalSha256": null,
+      "appliedSha256": "298a8fb536893f52ed014b4105a671d0f2823846748a03c9f62c96cef1156ab2"
+    },
+    {
+      "path": "apps/api/src/social/providers.ts",
+      "existed": true,
+      "originalSha256": "74476e9f682e2a94ab00ace90aa6229f89ccdcf9e4c2979902b1941597fce224",
+      "appliedSha256": "266a61fafdf907eb68051261e9a12c46c5341d994360afe4c32495983fa0468a"
+    },
+    {
+      "path": "apps/api/src/social/readiness.ts",
+      "existed": false,
+      "originalSha256": null,
+      "appliedSha256": "aca030bf6d948fa0a87a1b0d0470eb2cc443c047bc5eb520253263e2b24a7fdb"
+    },
+    {
+      "path": "apps/api/src/social/signals.ts",
+      "existed": false,
+      "originalSha256": null,
+      "appliedSha256": "c0d7e8c5889f40ff5698992c957f585983ecb847ccbe14e72cbd36f34de34e97"
+    },
+    {
+      "path": "apps/api/src/social/store.ts",
+      "existed": true,
+      "originalSha256": "8b87a058de2491d2c7d5ab10e53648b2eabe6029b8ea9357dd484d7e447abc2b",
+      "appliedSha256": "7e3bda0763b586842d17d30f3f8c4007ec22dc057ebce057a706d97fbb1944f3"
+    },
+    {
+      "path": "apps/api/src/social/subscriptions.ts",
+      "existed": true,
+      "originalSha256": "dd1aca6dc95a7ee16a7ac074124c11e43e4e1b0a8d3102efc95e72dfda3d13cd",
+      "appliedSha256": "e25d8aa7186222fb2febc0d6d0e62cd4e3005f4071da6b0a1252b0370442f133"
+    },
+    {
+      "path": "apps/api/src/social/worker.ts",
+      "existed": true,
+      "originalSha256": "cfac7a8d70cb04e8371663e048a2d2798cb73cef969d65dc892f5b8482655548",
+      "appliedSha256": "29eaadea49cc33dd6aa5eb4441fc168d199a518f47b462abcf8dd33443eb4c88"
+    },
+    {
+      "path": "apps/bot/src/index.ts",
+      "existed": true,
+      "originalSha256": "1a97635b1ce266e44f51690163194ef6d1eded42beb826af5e828c155c5a09b9",
+      "appliedSha256": "481d98fa2755b0518db0e242449757e6b0f60af0d6437cca9728f6c241befa1c"
+    },
+    {
+      "path": "apps/bot/src/modules/discordActionWorker.ts",
+      "existed": true,
+      "originalSha256": "edfaebf4958d7a64a3f5a0447b874d1f43d20fa9d688a884a51e9fddd5cdbb06",
+      "appliedSha256": "23e1b7190f8b716aab116d317e05cdb3e66c8b6ddcb310c004dd30c5600d6bb9"
+    },
+    {
+      "path": "apps/bot/src/modules/embedActions.ts",
+      "existed": true,
+      "originalSha256": "8bcbef482facaeb35eaee46a77a95b642472d806090217724787755dba0e7d46",
+      "appliedSha256": "79392e45d5bcd0b64d7ee17bb4cc6bf3fe74bc44cd6bd0d347137a6e52089288"
+    },
+    {
+      "path": "migrations/20261002_social_integrations.sql",
+      "existed": true,
+      "originalSha256": "f252ff4041076f612eeec760a7c7c2f208c14f394de69c7a3645b3e9276d5c4c",
+      "appliedSha256": "c6d549ab0e56a274581d17c459c04b46246c30475dc477462d530f4954fc52c9"
+    },
+    {
+      "path": "package-lock.json",
+      "existed": true,
+      "originalSha256": "8fbb1ccd35ac8ed973032b8be842ba14abcd63b21faa8fe235886d2aed8906cb",
+      "appliedSha256": "d9fddae250f0868793c30599826b288ad3296ad3169e190c96676f5ff882c356"
+    },
+    {
+      "path": "package.json",
+      "existed": true,
+      "originalSha256": "ebbf7d8fe0a20038cd530ec2660bcf06f435d9782c5eeff39dd6f03352f76eb9",
+      "appliedSha256": "1c4d48169a186fd507a8d50fdd9f8f75aaca35f4d4ddcc7f77160d96d8fef666"
+    },
+    {
+      "path": "scripts/apply-social-schema.mjs",
+      "existed": true,
+      "originalSha256": "39f777901496ed1b65a926357e9242dcf865408a16db15f8be121e46b9b8be19",
+      "appliedSha256": "177e2e38ce384014c4bbfc5ed528744e90f2742846ad67718e19c2a83ccdfe87"
+    },
+    {
+      "path": "scripts/check-social-config.mts",
+      "existed": false,
+      "originalSha256": null,
+      "appliedSha256": "3eb64d842bda608b34d564450af951408a2ebf7e27e45bbc8e977602cd8992c1"
+    },
+    {
+      "path": "tests/social-integration-contract.test.mjs",
+      "existed": true,
+      "originalSha256": "2d2e4a8f1cf577b4a88cd5b3b62d23aae110798e308b0520751e15a42e75cc34",
+      "appliedSha256": "39b3e23ca113138d4f6f26515600bca195fac3297fd226b249b2d9e7198c2d52"
+    },
+    {
+      "path": "tests/social-runtime.test.cjs",
+      "existed": false,
+      "originalSha256": null,
+      "appliedSha256": "a96307131c05b2c12296a63f2bd9d72775799a4dccd86504030d1426fb2f4200"
+    }
+  ]
+}

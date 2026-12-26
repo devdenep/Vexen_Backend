@@ -1,0 +1,4 @@
+-- VEXEN CONTROL Block 1
+-- REFERENCE ONLY: schema is represented by packages/database runSchemaMigration.
+-- DO NOT execute against production until explicitly authorized.
+-- New domains: license_catalog, guild_licenses, license_events, license_requests, support_threads, support_messages, server_audit_events.
